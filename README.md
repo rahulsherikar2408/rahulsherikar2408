@@ -1,5 +1,14 @@
 # 🍥 Hey there, I'm Rahul Sherikar!
 
+
+<p align="center">
+  <img
+    src="assets/naruto-banner.png"
+    alt="Rahul Sherikar - Full Stack Developer"
+    width="100%"
+  />
+</p>
+
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=F97316&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;MERN+%26+MEAN+Stack+Developer;Building+Modern+Web+Applications;Exploring+AI+%26+RAG+Technologies;Believe+It!+%F0%9F%94%A5" alt="Typing SVG" />
 </p>
