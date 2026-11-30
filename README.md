@@ -3,7 +3,7 @@
 
 <p align="center">
   <img
-    src="assets/naruto-banner.gif"
+    src="assets/naruto-banner1.gif"
     alt="Rahul Sherikar - Naruto Animated Banner"
     width="100%"
   />
