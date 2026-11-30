@@ -129,7 +129,7 @@
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=rahulsherikar2408&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Rahul's GitHub Stats" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=rahulsherikar2408&show_icons=true&theme=tokyonight&hide_border=true" alt="Rahul's GitHub Stats"/>
   <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rahulsherikar2408&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
 </p>
 
