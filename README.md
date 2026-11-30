@@ -3,8 +3,8 @@
 
 <p align="center">
   <img
-    src="assets/naruto-banner.png"
-    alt="Rahul Sherikar - Full Stack Developer"
+    src="assets/naruto-banner.gif"
+    alt="Rahul Sherikar - Naruto Animated Banner"
     width="100%"
   />
 </p>
