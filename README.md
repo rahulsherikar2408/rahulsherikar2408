@@ -69,14 +69,7 @@
 
 ### 🛠️ Tools & Technologies
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/MERN%20Stack-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/MEAN%20Stack-DD0031?style=for-the-badge&logo=angular&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white" />
-  <img src="https://img.shields.io/badge/RAG-AI%20Integration-orange?style=for-the-badge" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm,redux" />
 </p>
 
 ### 🧠 Core Concepts
