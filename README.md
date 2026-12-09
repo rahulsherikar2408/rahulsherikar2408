@@ -38,22 +38,33 @@
 
 ### 💻 Programming Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=js,ts,java,python,cpp" />
+  <img src="https://skillicons.dev/icons?i=js,ts,java,cpp,python,mysql" />
 </p>
 
 ### 🎨 Frontend Development
 <p>
-  <img src="https://skillicons.dev/icons?i=react,angular,html,css,tailwind,bootstrap,sass" />
+  <img src="https://skillicons.dev/icons?i=react,angular,html,css,tailwind,bootstrap,sass,pug" />
 </p>
 
 ### ⚙️ Backend Development
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,firebase" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express" />
 </p>
 
-### 🗄️ Databases & Cloud
+### 🗄️ Databases
 <p>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase,aws" />
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase" />
+</p>
+
+### ☁️ Cloud & Backend Services
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,firebase" />
+</p>
+
+### 🐳 DevOps
+<p>
+  <img src="https://skillicons.dev/icons?i=docker" />
+  <img src="https://img.shields.io/badge/Docker%20Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
 </p>
 
 ### 🛠️ Tools & Technologies
@@ -61,13 +72,19 @@
   <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm" />
 </p>
 
-### 🤖 AI & Other Technologies
-
 <p>
-  <img src="https://img.shields.io/badge/Google%20Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" />
+  <img src="https://img.shields.io/badge/MERN%20Stack-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/MEAN%20Stack-DD0031?style=for-the-badge&logo=angular&logoColor=white" />
+  <img src="https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white" />
   <img src="https://img.shields.io/badge/RAG-AI%20Integration-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Redux%20Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white" />
-  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
+</p>
+
+### 🧠 Core Concepts
+<p>
+  <img src="https://img.shields.io/badge/OOP-Concepts-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/DBMS-Database%20Management-4479A1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/DSA-Data%20Structures%20%26%20Algorithms-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/CN-Computer%20Networks-green?style=for-the-badge" />
 </p>
 
 ---
@@ -98,8 +115,9 @@
 - Integrated TMDB API for movie and TV show discovery, search, and detailed information.
 - Implemented JWT authentication and personalized watchlists.
 - Developed a community commenting system with create, edit, and delete functionality.
+- Containerized services using Docker and Docker Compose, configured Nginx, and deployed on Vercel.
 
-`React` `Node.js` `Express.js` `MongoDB` `Redux Toolkit` `TMDB API`
+`React` `Node.js` `Express.js` `MongoDB` `Docker` `Redux Toolkit` `TMDB API`
 
 ### 🛒 Shopkartz
 **Full Stack E-Commerce Application**
